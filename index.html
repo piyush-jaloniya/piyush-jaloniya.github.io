@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Piyush Jaloniya's data analyst portfolio with case studies in e-commerce analytics, self-service SQL, and explainable machine learning.">
+  <meta name="theme-color" content="#14231c">
+  <title>Piyush Jaloniya | Data Analyst Portfolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="header-shell" id="top">
+    <header class="site-header wrap">
+      <a class="monogram" href="#top" aria-label="Piyush Jaloniya, home">PJ<span aria-hidden="true">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="resume-link" href="assets/Resume_Piyush_Jaloniya.pdf" download>Download resume</a>
+    </header>
+  </div>
+  <main id="main">
+    <div class="hero-shell">
+      <section class="hero wrap" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker">Data Analyst <span aria-hidden="true">·</span> Indore, India</p>
+          <h1 id="page-title">Piyush<br>Jaloniya<span aria-hidden="true">.</span></h1>
+          <p class="intro">I build reliable data pipelines, use SQL to answer business questions, and turn the results into dashboards.</p>
+          <a class="button button-lime" href="#projects">Explore my projects</a>
+        </div>
+        <figure class="hero-chart">
+          <figcaption>
+            <p class="eyebrow">Olist e-commerce analytics</p>
+            <h2>How delivery timing relates to customer reviews</h2>
+            <p>Average review score out of 5</p>
+          </figcaption>
+          <div class="chart-area" aria-hidden="true">
+            <div class="chart-ticks"><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span><span>0</span></div>
+            <div class="chart-grid"></div>
+            <div class="chart-bars">
+              <div class="chart-column">
+                <div class="chart-bar chart-bar-on-time" style="--score: 85.8%"><strong>4.29</strong></div>
+                <span>On time or early</span>
+              </div>
+              <div class="chart-column">
+                <div class="chart-bar chart-bar-late" style="--score: 45.4%"><strong>2.27</strong></div>
+                <span>Late</span>
+              </div>
+            </div>
+          </div>
+          <p class="sr-only">Average review scores were 4.29 for on-time or early deliveries and 2.27 for late deliveries.</p>
+          <a class="chart-link" href="#olist">Read the Olist case study</a>
+        </figure>
+      </section>
+    </div>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <h2 id="projects-title">PROJECTS</h2>
+            <p>Business intelligence, self-service SQL, and explainable machine learning.</p>
+          </div>
+
+          <article class="feature" id="olist" aria-labelledby="olist-title">
+            <div class="feature-top">
+              <div class="feature-copy">
+                <p class="eyebrow">Business intelligence</p>
+                <h3 id="olist-title">Olist E‑commerce Analytics</h3>
+                <p>I analyzed Brazilian marketplace orders to understand revenue, delivery performance, and repeat purchases.</p>
+                <ul class="tags" aria-label="Technologies">
+                  <li>Power BI</li><li>SQL</li><li>Python</li><li>SQLite</li>
+                </ul>
+                <a class="text-link" href="https://github.com/piyush-jaloniya/olist-ecommerce-analytics">View on GitHub</a>
+              </div>
+              <div class="dashboard">
+                <div class="dashboard-controls" role="group" aria-label="Choose a Power BI report page">
+                  <button type="button" data-report="overview" aria-pressed="true">Overview</button>
+                  <button type="button" data-report="products" aria-pressed="false">Products</button>
+                  <button type="button" data-report="customers" aria-pressed="false">Customers</button>
+                </div>
+                <a class="dashboard-image" id="report-image-link" href="assets/powerbi-overview.png" target="_blank" rel="noopener">
+                  <img id="report-image" src="assets/powerbi-overview.png" alt="Power BI executive overview of Olist revenue, orders, and delivery performance" width="1291" height="800">
+                </a>
+                <p class="dashboard-caption" id="report-caption" aria-live="polite">Executive overview · Click the image to enlarge</p>
+              </div>
+            </div>
+            <div class="feature-bottom">
+              <div class="method">
+                <h4>How I built it</h4>
+                <p>I loaded the raw CSVs through a Python ETL pipeline, ran 33 data-quality and integrity checks, and modeled the data in a SQLite star schema. I wrote 10 SQL analyses and built an interactive web dashboard and a Power BI report.</p>
+              </div>
+              <dl class="metrics" aria-label="Key findings">
+                <div><dt>Delivered order revenue</dt><dd><strong>R$13.2M</strong><span>From 96,478 delivered orders</span></dd></div>
+                <div><dt>Revenue growth</dt><dd><strong>141.1%</strong><span>Jan–Aug 2018 vs. Jan–Aug 2017</span></dd></div>
+                <div><dt>Repeat buyers</dt><dd><strong>3.0%</strong><span>2,801 of 93,358 buyers</span></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <div class="project-grid">
+            <article class="project-card" id="nl2sql" aria-labelledby="nl2sql-title">
+              <div class="project-visual query-visual">
+                <div class="query-example" aria-label="Example of how NL2SQL turns a question into a SQL query">
+                  <p class="eyebrow">Example interaction</p>
+                  <p class="query-prompt">Which categories generated the most revenue?</p>
+                  <pre><code><span>SELECT</span> category, <span>SUM</span>(revenue) <span>AS</span> sales
+<span>FROM</span> order_summary
+<span>GROUP BY</span> category
+<span>ORDER BY</span> sales <span>DESC</span>
+<span>LIMIT</span> 5;</code></pre>
+                </div>
+              </div>
+              <div class="project-copy">
+                <p class="eyebrow">Self-service analytics</p>
+                <h3 id="nl2sql-title">NL2SQL Query Engine</h3>
+                <p>I built a tool that turns plain-English questions into SQL and interactive charts. It uses the database schema to validate read-only queries and supports follow-up questions so users can refine the results.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li></ul>
+                <a class="text-link" href="https://github.com/piyush-jaloniya/NL2SQL">View on GitHub</a>
+              </div>
+            </article>
+
+            <article class="project-card" id="mlforge" aria-labelledby="mlforge-title">
+              <div class="project-visual workflow-visual">
+                <div class="workflow-example">
+                  <p class="eyebrow">Model workflow</p>
+                  <ol class="workflow">
+                    <li><strong>Prepare</strong><span>Check data quality and transform features</span></li>
+                    <li><strong>Train</strong><span>Compare models and evaluate performance</span></li>
+                    <li><strong>Explain</strong><span>Use SHAP to see which features influence predictions</span></li>
+                  </ol>
+                </div>
+              </div>
+              <div class="project-copy">
+                <p class="eyebrow">Explainable machine learning</p>
+                <h3 id="mlforge-title">MLForge</h3>
+                <p>I built a no-code platform for preparing data, training and comparing models, and explaining predictions. It supports classification, regression, clustering, and other model types through a browser interface.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>scikit-learn</li><li>SHAP</li><li>Plotly</li></ul>
+                <a class="text-link" href="https://github.com/piyush-jaloniya/MLForge-Build.Explain.Predict.Repeat">View on GitHub</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="wrap about-grid">
+          <div class="about-copy">
+            <h2 id="about-title">About me</h2>
+            <p class="about-intro">I’m Piyush Jaloniya, a data analyst based in Indore, India. I studied computer applications at IPS Academy and specialized in artificial intelligence and machine learning at Chandigarh University.</p>
+            <p>At Praeferre, I worked with compliance data from systems including AWS, Jira, and Okta. I designed PostgreSQL schemas and built APIs for a platform that tracked audit evidence and control status across six integrations.</p>
+            <p>I’m interested in business questions that lead to a decision, such as where delivery delays are hurting the customer experience. My approach is to trace the numbers back to their source, check how they were calculated, and explain the findings in plain language.</p>
+          </div>
+          <div class="about-details">
+            <div class="about-panel experience">
+              <h3>Experience</h3>
+              <div class="experience-title">
+                <div>
+                  <strong>Praeferre</strong>
+                  <p>Technical Associate (AI &amp; Data Science Intern)</p>
+                </div>
+                <p class="eyebrow">Oct 2025 – Apr 2026</p>
+              </div>
+              <ul>
+                <li>Monitored a compliance data pipeline running 44+ checks across six platforms and turned the results into audit-ready reports.</li>
+                <li>Automated document gap analysis, cutting manual evidence review from weeks to hours per audit.</li>
+              </ul>
+            </div>
+            <div class="about-panel">
+              <h3>Education</h3>
+              <ul class="education-list">
+                <li>
+                  <div>
+                    <strong>Chandigarh University</strong>
+                    <p>Master of Computer Applications, AI &amp; Machine Learning</p>
+                  </div>
+                  <span class="eyebrow">2024–2026</span>
+                </li>
+                <li>
+                  <div>
+                    <strong>IPS Academy, Indore</strong>
+                    <p>Bachelor of Computer Applications</p>
+                  </div>
+                  <span class="eyebrow">2021–2024</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <h2 id="skills-title">Skills</h2>
+          </div>
+          <ul class="skills-grid">
+            <li class="skill-group">
+              <h3>SQL &amp; databases</h3>
+              <p>Joins, CTEs, window functions, and dimensional modeling.</p>
+              <ul class="tags" aria-label="Database tools"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li></ul>
+            </li>
+            <li class="skill-group">
+              <h3>Python &amp; data preparation</h3>
+              <p>ETL pipelines, data cleaning and validation, and exploratory data analysis.</p>
+              <ul class="tags" aria-label="Data preparation tools"><li>Python</li><li>Pandas</li><li>NumPy</li></ul>
+            </li>
+            <li class="skill-group">
+              <h3>BI &amp; visualization</h3>
+              <p>Building dashboards, tracking business metrics, and reporting findings.</p>
+              <ul class="tags" aria-label="Visualization tools"><li>Power BI</li><li>Tableau</li><li>Excel</li><li>Plotly</li></ul>
+            </li>
+            <li class="skill-group">
+              <h3>Applied machine learning</h3>
+              <p>Training and evaluating models, explaining predictions, and serving results through APIs.</p>
+              <ul class="tags" aria-label="Machine learning tools"><li>scikit-learn</li><li>SHAP</li><li>FastAPI</li></ul>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact-grid">
+          <div>
+            <h2 id="contact-title">Get in touch</h2>
+            <p>Interested in discussing a data analyst role or one of my projects?</p>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-lime" href="mailto:piyush06jaloniya@gmail.com">Email me</a>
+            <a class="button button-outline" href="https://www.linkedin.com/in/piyush-jaloniya">LinkedIn</a>
+            <a class="button button-outline" href="https://github.com/piyush-jaloniya">GitHub</a>
+          </div>
+        </div>
+      </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap"><span>Piyush Jaloniya</span><a href="#top">Back to top</a></div>
+  </footer>
+</body>
+</html>
