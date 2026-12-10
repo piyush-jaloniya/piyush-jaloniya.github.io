@@ -107,41 +107,41 @@
 
           <div class="project-grid">
             <article class="project-card" id="nl2sql" aria-labelledby="nl2sql-title">
-              <div class="project-visual query-visual">
-                <div class="query-example" aria-label="Example of how NL2SQL turns a question into a SQL query">
-                  <p class="eyebrow">Example interaction</p>
-                  <p class="query-prompt">Which categories generated the most revenue?</p>
-                  <pre><code><span>SELECT</span> category, <span>SUM</span>(revenue) <span>AS</span> sales
-<span>FROM</span> order_summary
-<span>GROUP BY</span> category
-<span>ORDER BY</span> sales <span>DESC</span>
-<span>LIMIT</span> 5;</code></pre>
-                </div>
-              </div>
+              <figure class="project-media">
+                <a class="project-media-link" href="assets/nl2sql-query-demo.jpg" target="_blank" rel="noopener">
+                  <span class="project-media-frame">
+                    <img src="assets/nl2sql-query-demo.jpg" alt="NL2SQL showing a question about revenue by country, its SQL query, and a bar chart of the Chinook sample results" width="1279" height="710" loading="lazy">
+                  </span>
+                  <span class="project-media-label">View full-size screenshot</span>
+                </a>
+              </figure>
               <div class="project-copy">
                 <p class="eyebrow">Self-service analytics</p>
                 <h3 id="nl2sql-title">NL2SQL Query Engine</h3>
                 <p>I built a tool that turns plain-English questions into SQL and interactive charts. It uses the database schema to validate read-only queries and supports follow-up questions so users can refine the results.</p>
+                <p>The screenshot uses a demo SQL response and query results from the Chinook sample database.</p>
                 <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li></ul>
                 <a class="text-link" href="https://github.com/piyush-jaloniya/NL2SQL">View on GitHub</a>
               </div>
             </article>
 
             <article class="project-card" id="mlforge" aria-labelledby="mlforge-title">
-              <div class="project-visual workflow-visual">
-                <div class="workflow-example">
-                  <p class="eyebrow">Model workflow</p>
-                  <ol class="workflow">
-                    <li><strong>Prepare</strong><span>Check data quality and transform features</span></li>
-                    <li><strong>Train</strong><span>Compare models and evaluate performance</span></li>
-                    <li><strong>Explain</strong><span>Use SHAP to see which features influence predictions</span></li>
-                  </ol>
-                </div>
-              </div>
+              <figure class="project-media">
+                <a class="project-media-link" href="assets/mlforge-iris-shap.png" target="_blank" rel="noopener">
+                  <span class="project-media-frame">
+                    <img src="assets/mlforge-iris-shap.png" alt="Bar chart of mean absolute SHAP values for the four Iris measurements, with petal width and petal length ranked highest" width="1784" height="848" loading="lazy">
+                  </span>
+                  <span class="project-media-label">View full-size SHAP chart</span>
+                </a>
+              </figure>
               <div class="project-copy">
                 <p class="eyebrow">Explainable machine learning</p>
                 <h3 id="mlforge-title">MLForge</h3>
                 <p>I built a no-code platform for preparing data, training and comparing models, and explaining predictions. It supports classification, regression, clustering, and other model types through a browser interface.</p>
+                <div class="project-example">
+                  <h4>Iris classification example</h4>
+                  <p>A random forest trained on the bundled Iris dataset achieved <strong>90% accuracy</strong> (27 of 30 held-out flowers). Petal width and petal length had the largest average influence on its predictions.</p>
+                </div>
                 <ul class="tags" aria-label="Technologies"><li>Python</li><li>scikit-learn</li><li>SHAP</li><li>Plotly</li></ul>
                 <a class="text-link" href="https://github.com/piyush-jaloniya/MLForge-Build.Explain.Predict.Repeat">View on GitHub</a>
               </div>
